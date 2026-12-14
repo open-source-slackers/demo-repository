@@ -11,7 +11,10 @@
 | 用一条命令（如 `/commit`）快速、规范地提交代码改动 | 实测输入“支持自动 git commit 吗？”，原版 Pi 回答“可以，但不是全自动的”。它需要依赖复杂的系统提示词来约束模型，在对话中先执行 `git status`，再手动用显式路径执行 `git add`，最后 commit，且不允许多余操作。 | 缺少一个**硬编码的、确定性的专属扩展命令**。每次提交都让 AI 去“思考”并调用 bash，不仅消耗大量 Token，而且换个模型或上下文过长时，极易忘记规则导致提交失败。目前无法做到真正的“一步到位”且每次都能符合规范。 |
 
 **【附件：现状测试截图】**
-*![屏幕截图 2026-12-03 170648](C:\Users\42418\Pictures\Screenshots\屏幕截图 2026-12-03 170648.png)*
+<img width="612" height="498" alt="屏幕截图 2026-12-14 083017" src="https://github.com/user-attachments/assets/44cffeb0-8803-4be8-9d6a-bd52e738daa3" />
+<img width="618" height="373" alt="屏幕截图 2026-12-14 082829" src="https://github.com/user-attachments/assets/bace2c3c-d534-4f09-a87f-6916da2f6542" />
+<img width="620" height="628" alt="屏幕截图 2026-12-14 082724" src="https://github.com/user-attachments/assets/40f8856e-e3b4-494b-b323-b532c9621b24" />
+
 
 ## 2. 目标用户与场景
 
